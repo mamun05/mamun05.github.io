@@ -86,7 +86,7 @@ CS 348: Information Systems [[Course Page]](teaching/cs348/)
 - Institute for Advanced Computer Studies (UMIACS) Lecture Series, University of Maryland (60 minutes) [[Slides & Video]](https://spatialhandling-lectureseries.umiacs.io/talks/l0401/): 2021 (Host: Professor [Hanan Samet](https://www.cs.umd.edu/~hjs/))
 
 **Workshop/Conference Presentations**
-- [GeoAI@SIGSPATIAL (~15 minutes)](https://events.ornl.gov/acmsigspatial-geoai2025/event-agenda/) [[Slides]](GeoAI_25_Slides_Final.pdf): 2025
+- [GeoAI@SIGSPATIAL (~15 minutes)](https://sigspatial2025.sigspatial.org/workshop/) [[Slides]](GeoAI_25_Slides_Final.pdf): 2025
 - [IEEE MDM (~15 minutes)](https://mdm2022.cs.ucy.ac.cy/index.html@p=242417.html) [[Slides & Video]](https://www.youtube.com/embed/zs0nzjAWh_Q): 2022
 
 ## Service
@@ -95,7 +95,8 @@ CS 348: Information Systems [[Course Page]](teaching/cs348/)
 - [IEEE Transactions on Knowledge and Data Engineering (TKDE)](https://www.computer.org/csdl/journal/tk): 2025, 2026
 
 **External Review**
-- [53rd International Conference on Very Large Data Bases (VLDB)](https://vldb.org/2027/): 2026
+- [International Conference on Very Large Data Bases (VLDB'27)](https://vldb.org/2027/): 2026
+- [International Conference on Management of Data (SIGMOD’27)](https://2027.sigmod.org/): 2026
 
 
 ## Awards and Honors
