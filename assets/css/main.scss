@@ -192,3 +192,12 @@ figcaption {
   .w { padding: 2rem 1.2rem; }
   .profile-img { width: 40%; }
 }
+
+// Phones: stack the photo above the intro instead of wrapping text around it
+@media (max-width: 600px) {
+  .profile-img {
+    float: none;
+    width: 55%;
+    margin: 0 auto 1.5rem;
+  }
+}
