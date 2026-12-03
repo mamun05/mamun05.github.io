@@ -1,3 +1,5 @@
+> This website template is adapted from [Julian Straub](https://jstraub.github.io/)'s homepage.
+
 # no style, please!
 
 <img src="https://raw.githubusercontent.com/hanwenguo/hugo-theme-nostyleplease/main/logo.png" width="64" align="left" />A (nearly) no-CSS, fast, minimalist [Hugo](https://gohugo.io/) theme ported from [riggraz/no-style-please](https://github.com/riggraz/no-style-please/).
