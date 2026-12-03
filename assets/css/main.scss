@@ -1,36 +1,5 @@
 // -------------- FONTS -------------- //
-// Lato, self-hosted. SIL Open Font License 1.1.
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/lato/lato-400.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/lato/lato-400-italic.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('/fonts/lato/lato-700.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('/fonts/lato/lato-900.woff2') format('woff2');
-}
+// System font stack (no web font), matching jstraub.github.io.
 
 // -------------- THEME SWITCHER -------------- //
 @mixin theme($--bg-color, $--primary-text-color, $--secondary-text-color, $--link-color, $--visited-link-color, $--highlight) {
@@ -106,9 +75,9 @@ body[a="light"] { @include light-appearance; }
 html { height: 100%; }
 
 body {
-  font-family: Lato, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 14px;
-  line-height: 1.4;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
   margin: 0;
   min-height: 100%;
   overflow-wrap: break-word;
@@ -116,39 +85,32 @@ body {
 
 .post-meta { text-align: right; }
 
-h1, h2, h3, h4, h5, h6 { font-family: Lato, sans-serif; font-weight: 900; }
-
 h2, h3, h4, h5, h6 { margin-top: 0.5rem; }
 
-hr { margin: 2rem 0; }
-
-p {
-  margin: 0.4rem 0;
-  text-align: justify;
-  text-justify: inter-word;
-  -webkit-hyphens: auto;
-  -moz-hyphens: auto;
-  hyphens: auto;
-}
+p { margin: 0.4rem 0; }
 
 li { margin: 0.4rem 0; }
 
+p, li {
+  text-align: justify;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
 .w {
-  max-width: 640px;
+  max-width: 780px;
   margin: 0 auto;
   padding: 4rem 2rem;
 }
 
-.toc {
-  padding: 1rem;
-}
+.toc { padding: 1rem; }
 
 hr {
-  text-align: center;
+  margin: 2rem 0;
   border: 0;
-
-  &:before { content: '/////' }
-  &:after { content: attr(data-content) '/////' }
+  border-top: 1px solid currentColor;
+  opacity: 0.2;
 }
 
 pre {
@@ -160,7 +122,7 @@ pre {
 table { width: 100%; }
 
 table, th, td {
-  border: thin solid black;
+  border: thin solid currentColor;
   border-collapse: collapse;
   padding: 0.4rem;
 }
@@ -179,7 +141,7 @@ code.has-jax {
 
 blockquote {
   font-style: italic;
-  border: thin solid black;
+  border: thin solid currentColor;
   padding: 1rem;
 
   p { margin: 0; }
@@ -194,4 +156,39 @@ img {
 figcaption {
   text-align: center;
   opacity: 0.5;
+}
+
+// -------------- HOMEPAGE -------------- //
+
+.profile-img {
+  float: right;
+  width: 35%;
+  margin: 0 0 1.5rem 2rem;
+  border-radius: 50%;
+}
+
+// Pill-shaped link buttons
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+
+  a {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid currentColor;
+    border-radius: 1rem;
+    font-size: 0.85em;
+    text-decoration: none;
+    transition: opacity 0.15s;
+
+    &:hover { opacity: 0.7; text-decoration: none; }
+  }
+}
+
+@media (max-width: 768px) {
+  .w { padding: 2rem 1.2rem; }
+  .profile-img { width: 40%; }
 }
