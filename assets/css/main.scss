@@ -183,17 +183,20 @@ figcaption {
 .pillars {
   --gap: 0.5rem;
   --col-center: calc((100% - var(--gap)) / 4);  // horizontal center of the left box
-  font-size: 11px;
+  font-size: 1em;  // same size as the page text
   line-height: 1.3;
   text-align: center;
-  // Same width for every diagram so the text beside them lines up across sections;
-  // wide enough for the longest lines ("Learned Multi-Dimensional Indexes [4]", the Teaching base box) at 11px
-  width: 380px;
-  max-width: 65%;
+  // As wide as needed for two equal boxes with every line on one line (the two 1fr
+  // columns size to the wider box). Too wide to sit beside text at this font size,
+  // so the figure is centered on its own line above the text.
+  float: none;
+  width: max-content;
+  max-width: 100%;
+  margin: 0.5rem auto 1.5rem;
 
   .pillars-title {
     font-weight: 700;
-    font-size: 1.5em;
+    font-size: 1.2em;
   }
 
   // "A + B": center the "+" itself so it sits over the stem below
@@ -264,11 +267,8 @@ figcaption {
     hyphens: none;
   }
 
-  // Items are bold; a reference tag after one (e.g. "[1]") is normal weight
-  // and links to the Research bullet
-  li { font-weight: 700; }
+  // Reference tag after an item (e.g. "[1]"); it links to the Research bullet
   li .pillar-venue, li a.pillar-venue:visited {
-    font-weight: 400;
     color: inherit;
     white-space: nowrap;
   }
@@ -308,7 +308,6 @@ figcaption {
     border: 2px solid currentColor;
     border-radius: 0.4rem;
     padding: 0.3rem 0.5rem;
-    font-weight: 600;
   }
 }
 

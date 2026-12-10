@@ -30,10 +30,11 @@ I am a Ph.D. candidate in the Department of Computer Science at Purdue Universit
 
 ## Research
 
-{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing and Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-D Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents |; Data Trustworthiness|#db-for-agents|" base="Design Principles: Instance-Optimization | Extensibility" >}}
+{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing & Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-D Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents |; Data Trustworthiness|#db-for-agents|" base="Design Principles: Instance-Optimization | Extensibility" >}}
 
 I build ML-enhanced system components using two design principles: (1) **Instance-Optimization**: custom-tailoring components to specific data and query workloads and (2) **Extensibility**: augmenting existing components rather than replacing them.
-I am now extending instance-optimization to agentic workloads involving branchable databases. As autonomous AI agents gain write access to databases, I pose the following question: Should we trust the data retrieved from an agent-modified database, and if so, to what degree? My long-term goal is to build **instance-optimized and trustworthy database systems for AI agents**.
+I am now extending instance-optimization to agentic workloads involving branchable databases. As autonomous AI agents gain write access to databases, I pose the following question: *Should we trust the data retrieved from an agent-modified database, and if so, to what degree?* 
+My long-term goal is to build **instance-optimized and trustworthy database systems for AI agents**.
 
 
 **ML for Systems**
