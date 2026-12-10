@@ -1,1 +1,2 @@
-<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if not (hasPrefix .Destination "#") }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* A link to "#" is a placeholder (e.g. a paper not yet online): it looks like a link but does nothing when clicked. */ -}}
+<a href="{{ .Destination | safeURL }}"{{ if eq .Destination "#" }} onclick="return false;"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }}{{ if not (or (hasPrefix .Destination "#") (hasPrefix .Destination "mailto:")) }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>

@@ -5,20 +5,18 @@ img = "/images/abdullah_image.jpg"
 draft = false
 +++
 
-I am a Ph.D. candidate in the Department of Computer Science at Purdue University, advised by Professor [Walid G. Aref](https://www.cs.purdue.edu/people/faculty/aref.html). I expect to graduate in May 2027. My research is at the intersection of Database Systems and AI/ML: **ML for Systems** and **Systems for AI**. I have also been fortunate to engage in research collaboration with Professor [Jianguo Wang](https://www.cs.purdue.edu/homes/csjgwang/) and Professor [Chunwei Liu](https://www.cs.purdue.edu/homes/chunwei/).
+I am a Ph.D. candidate in the Department of Computer Science at Purdue University, advised by Professor [Walid G. Aref](https://www.cs.purdue.edu/people/faculty/aref.html). I expect to graduate in May 2027. My research is at the intersection of Database Systems and AI/ML: **ML for Systems** and **Systems for AI**. I envision building the next generation of database systems to tackle the following challenges in agentic AI: (1) Efficiently processing agent-issued queries and (2) Ensuring the trustworthiness of agent-modified data. I have also been fortunate to engage in research collaboration with Professor [Jianguo Wang](https://www.cs.purdue.edu/homes/csjgwang/) and Professor [Chunwei Liu](https://www.cs.purdue.edu/homes/chunwei/).
 
 **I am on the 2026–27 academic job market.**
 {.job-market}
 
 
 [CV [PDF]](Abdullah_Al_Mamun_CV.pdf)
-[Google Scholar](https://scholar.google.com/citations?user=DGPkKrkAAAAJ&hl=en)
+[Scholar](https://scholar.google.com/citations?user=DGPkKrkAAAAJ&hl=en)
 [LinkedIn](https://www.linkedin.com/in/mamunabdullahal/)
 [ORCID](https://orcid.org/0000-0001-7178-4875)
+[Email](mailto:mamuna@purdue.edu)
 {.contact-links}
-
-**Contact:**
-mamuna[at]purdue[dot]edu
 
 [Research](#research)
 [Publications](#publications)
@@ -32,18 +30,18 @@ mamuna[at]purdue[dot]edu
 
 ## Research
 
-{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing and Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-Dimensional Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents|[7]; Data Trustworthiness|#db-for-agents|[7]" base="Design Principles: Instance-Optimization | Extensibility" >}}
+{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing and Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-D Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents |; Data Trustworthiness|#db-for-agents|" base="Design Principles: Instance-Optimization | Extensibility" >}}
 
-I build ML-enhanced system components often guided by two principles: (1) **Instance-Optimization**: custom-tailoring components to specific data and query workloads and (2) **Extensibility**: augmenting existing components rather than replacing them. Specifically, I develop **learned index** structures that improve query processing performance over multi-dimensional (spatial) and high-dimensional (vector) data. 
+I build ML-enhanced system components using two design principles: (1) **Instance-Optimization**: custom-tailoring components to specific data and query workloads and (2) **Extensibility**: augmenting existing components rather than replacing them.
+I am now extending instance-optimization to agentic workloads involving branchable databases. As autonomous AI agents gain write access to databases, I pose the following question: Should we trust the data retrieved from an agent-modified database, and if so, to what degree? My long-term goal is to build **instance-optimized and trustworthy database systems for AI agents**.
 
-I am now bringing instance-optimization to AI agents that explore speculative database branches through high-frequency forking. Autonomous agents with write permissions raises a central question: *Should we trust the data retrieved from an agent-modified database, and if so, to what degree?* My long-term goal is to build **instance-optimized and trustworthy database systems for agents.**
 
 **ML for Systems**
 
 - {{< anchor "ai-r-tree" >}}1. **The AI+R-tree: An Instance-Optimized R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a disk-based R-tree, and up to 5.4× faster under dynamic workloads with up to 99% recall.
-- {{< anchor "query-tradeoffs" >}}2. **Query Processing Tradeoffs** ([GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). Supporting dynamic query workloads, investigation on ML model selction, designing a custom loss function taiolred to the requirement of query processing, and up to 5.4× faster under dynamic workloads with up to 99% recall.
+- {{< anchor "query-tradeoffs" >}}2. **Query Processing Tradeoffs** ([GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). Supporting dynamic query workloads, investigation on ML model selction, designing a custom loss function taiolred to the requirements of query processing, and up to 5.4× faster under dynamic workloads with up to 99% recall.
 - {{< anchor "extensibility" >}}3. **Extensibility of Learned Indexes** (in preparation). How many ways can a learned one-dimensional index be extended to multi-dimensional spaces without modifying it? Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five extension approaches and compared under read-only, write-only, and mixed workloads.
-- {{< anchor "learned-md-indexes" >}}4. **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and ten open research directions.
+- {{< anchor "learned-md-indexes" >}}4. **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and 10 open research directions.
 {.research-refs}
 
 
@@ -54,20 +52,20 @@ I am now bringing instance-optimization to AI agents that explore speculative da
 
 **What's Next**
 
-- {{< anchor "robust-indexes" >}}6. **Robust, Deployable Learned Indexes**. keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
-- {{< anchor "db-for-agents" >}}7. **Database Systems for AI Agents**. instance-optimized indexing and query processing for branchable databases, and native support for verifying data that agents have modified.
+- {{< anchor "robust-indexes" >}} **Robust, Deployable Learned Indexes**. keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
+- {{< anchor "db-for-agents" >}} **Database Systems for AI Agents**. instance-optimized indexing and query processing for branchable databases, and native support for data (not code) verification that agents have modified.
 {.research-refs}
 
 
 
 ## Publications
 
-**arXiV / In Preparation**
+{{< details summary="arXiv / In Preparation" >}}
 - **Abdullah Al-Mamun**, Yeasir Rayhan, and Walid G. Aref. ["iFVS: Towards Instance-Optimized Filtered Vector Search."](https://arxiv.org/abs/2607.22922) (arXiv/preprint), 2026. 
-- **Abdullah Al-Mamun**, Lu Xing, and Walid G. Aref. "On the Extensibility of Learned Indexes From the One- to Multi-dimensional Spaces." (In preparation), 2026. 
+- **Abdullah Al-Mamun**, Lu Xing, and Walid G. Aref. ["On the Extensibility of Learned Indexes From the One- to Multi-dimensional Spaces."](#) (In preparation), 2026. 
+{{< /details >}}
 
-**Recent Publications**
-
+{{< details summary="Recent Publications" >}}
 - **Abdullah Al-Mamun**, Hao Wu, Qiyang He, Jianguo Wang, and Walid G. Aref. ["A Survey of Learned Indexes for the Multi-dimensional Space."](https://dl.acm.org/doi/full/10.1145/3768575) ACM Computing Surveys (CSUR), Volume 58, Issue 4, pp. 1-37, 2025. 
 
 - **Abdullah Al-Mamun**, Jianguo Wang, and Walid G. Aref. ["Learned Indexes From the One-dimensional to the Multi-dimensional Spaces: Challenges, Techniques, and Opportunities."](https://dl.acm.org/doi/abs/10.1145/3722212.3725639) In Companion of the International Conference on Management of Data (SIGMOD, **Tutorial Track**), pp. 788-796, 2025. 
@@ -77,6 +75,7 @@ I am now bringing instance-optimization to AI agents that explore speculative da
 - **Abdullah Al-Mamun**, Ch. Md. Rakin Haider, Jianguo Wang, and Walid G. Aref. ["The “AI+ R”-tree: An Instance-optimized R-tree."](https://ieeexplore.ieee.org/abstract/document/9861112) In Proceedings of the 23rd IEEE International Conference on Mobile Data Management (MDM), pp. 9-18. IEEE, 2022. 
 
 - **Abdullah Al-Mamun**, Hao Wu, and Walid G. Aref. ["A Tutorial on Learned Multi-dimensional Indexes."](https://dl.acm.org/doi/abs/10.1145/3397536.3426358) In Proceedings of the 28th International Conference on Advances in Geographic Information Systems (SIGSPATIAL, **Tutorial Track**), pp. 1-4, 2020.
+{{< /details >}}
 
 {{< details summary="Prior Publications" >}}
 - **Abdullah Al-Mamun**, Antonina Kolokolova, Dan Brake. ["Detecting Contextual Anomalies from Time-Changing Sensor Data Streams."](https://aaltodoc.aalto.fi/server/api/core/bitstreams/cc7d9835-8c31-4001-852d-dcb00ebca518/content#page=17) In Proceedings of the Doctoral Consortium of the 25th ECML PKDD, p.13, 2015. [(M.Sc. Thesis](https://hdl.handle.net/20.500.14783/14572)-Related)
@@ -97,7 +96,7 @@ I am now bringing instance-optimization to AI agents that explore speculative da
 
 {{< pillars title="Each Course" left="Human-Only Component" left_items="Critical Thinking; Solid Foundational Knowledge; Problem Solving Without AI" right="AI-Assisted Component" right_items="Problem Solving Using AI; Learning to Verify Solutions; Responsible Use of AI" base="Tailor to Class Size and Course Level | Redesign Assessment" >}}
 
-I aim to train the next generation of students and researchers with a solid foundation in core concepts and the ability to use AI effectively and responsibly. Each course I teach will have two components: (1) **Human-Only**: thinking critically and solving problems without AI and (2) **AI-Assisted**: effectively and responsibly using AI to solve problems. Learning to verify AI-generated outputs is an integral part of the latter component.
+Each course I teach will have two components: (1) **Human-Only**: thinking critically and solving problems without AI and (2) **AI-Assisted**: effectively and responsibly using AI to solve problems. Learning to verify AI-generated outputs is an integral part of the latter component. I envision custom-tailoring each course to its learning outcomes, class size, and the students’ academic level. I believe that traditional assessment methods and criteria should also be redesigned.
 
 **Instructor**
 
