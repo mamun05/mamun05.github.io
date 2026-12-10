@@ -72,13 +72,7 @@ I build ML-enhanced database system components guided by two principles: (1) *In
 {{< /details >}}
 
 
-## Education
 
-- Ph.D. in Computer Science, Purdue University, USA (expected: **May 2027**)
-
-- M.Sc. in Computer Science, Memorial University of Newfoundland, Canada
-
-- B.Sc. in Computer Science, Islamic University of Technology, Bangladesh
 
 ## Teaching
 
@@ -121,6 +115,14 @@ CS 348: Information Systems [[Course Page]](teaching/cs348/)
 **External Review**
 - [International Conference on Very Large Data Bases (VLDB'27)](https://vldb.org/2027/): 2026
 - [International Conference on Management of Data (SIGMOD’27)](https://2027.sigmod.org/): 2026
+
+## Education
+
+- Ph.D. in Computer Science, Purdue University, USA (**expected: May 2027**)
+
+- M.Sc. in Computer Science, Memorial University of Newfoundland, Canada
+
+- B.Sc. in Computer Science, Islamic University of Technology, Bangladesh
 
 
 ## Awards and Honors
