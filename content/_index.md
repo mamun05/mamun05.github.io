@@ -29,17 +29,18 @@ I build ML-enhanced database system components guided by two principles: (1) *In
 
 **ML for Systems**
 
-- **The AI+R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112), [GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a disk-based R-tree, and up to 5.4× faster under dynamic workloads with up to 99% recall.
-- **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and ten open research directions.
+- **The AI+R-tree: An Instance-Optimized R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112), [GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a disk-based R-tree, and up to 5.4× faster under dynamic workloads with up to 99% recall.
 - **Extensibility of Learned Indexes** (in preparation). How many ways can a learned one-dimensional index be extended to multi-dimensional spaces without modifying it? Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five extension approaches and compared under read-only, write-only, and mixed workloads.
+- **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and ten open research directions.
+
 
 **Systems for AI**
 
-- **iFVS: Instance-optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Introduces filter-aware, query-specific codebooks for quantized filtered vector search, improving the QPS–recall trade-off over several fixed-codebook baselines.
+- **iFVS: Towards Instance-Optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Introduces filter-aware, query-specific codebooks for quantized filtered vector search, improving the QPS–recall trade-off over several fixed-codebook baselines.
 
-**Future Directions**
+**What's Next**
 
-- **Robust, Deployable Learned Indexes:** keeping learned multi-dimensional indexes fast as data and queries shift, and an easy-to-adopt framework for plugging them into real systems. 
+- **Robust, Deployable Learned Indexes:** keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
 - **Database Systems for AI Agents:** instance-optimized indexing and query processing for branchable databases, and native support for verifying data that agents have modified.
 
 
