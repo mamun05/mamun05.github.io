@@ -25,7 +25,22 @@ mamuna[at]purdue[dot]edu
 
 {{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components; Indexing and Query Processing; Learned Multi-Dimensional Indexes" right="Systems for AI" right_items="Filtered Vector Search; Branchable Databases; Data Trustworthiness" base="Design Principles: Instance-Optimization | Extensibility" >}}
 
-Broadly, my research interests include the interplay between AI/ML and database systems, with a particular focus on indexing and query processing in spatial, vector, and branchable databases. In **ML for Database Systems** direction, I build ML-enhanced system components that are *instance-optimized*, i.e., custom-tailored to specific data and query workloads. Specifically, I develop learned index structures that improve the efficiency of query processing over multi-dimensional (spatial) data. I am also expanding my research toward instance-optimized **Database Systems for AI Agents**. The systems I envision are tailored to specific AI agents that explore speculative branches through high-frequency forking. These systems aim to process agent-issued queries efficiently while keeping agent-modified data trustworthy.
+I build ML-enhanced database system components guided by two principles: (1) *Instance-optimization*: custom-tailoring components to specific data and query workloads and (2) *Extensibility*: augmenting existing components rather than replacing them. Specifically, I develop **learned index** structures that improve query processing performance over multi-dimensional (spatial) and high-dimensional (vector) data. For example, The AI+R-tree adds a learned component to the R-tree while keeping the original structure as a fallback. I am now bringing instance-optimization to AI agents that explore speculative database branches through high-frequency forking. Autonomous agents with write permissions may also inadvertently insert/update/delete data. This raises a central question: *Should we trust the data retrieved from an agent-modified database, and if so, to what degree?* My long-term goal is to build **instance-optimized and trustworthy database systems for agentic workloads.** 
+
+**ML for Systems**
+
+- **The AI+R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112), [GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a disk-based R-tree, and up to 5.4× faster under dynamic workloads with up to 99% recall.
+- **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and ten open research directions.
+- **Extensibility of Learned Indexes** (in preparation). How many ways can a learned one-dimensional index be extended to multi-dimensional spaces without modifying it? Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five extension approaches and compared under read-only, write-only, and mixed workloads.
+
+**Systems for AI**
+
+- **iFVS: Instance-optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Introduces filter-aware, query-specific codebooks for quantized filtered vector search, improving the QPS–recall trade-off over several fixed-codebook baselines.
+
+**Future Directions**
+
+- **Robust, Deployable Learned Indexes:** keeping learned multi-dimensional indexes fast as data and queries shift, and an easy-to-adopt framework for plugging them into real systems. 
+- **Database Systems for AI Agents:** instance-optimized indexing and query processing for branchable databases, and native support for verifying data that agents have modified.
 
 
 
@@ -69,8 +84,7 @@ Broadly, my research interests include the interplay between AI/ML and database 
 
 {{< pillars title="Each Course" left="Human-Only Component" left_items="Critical Thinking; Solid Foundational Knowledge; Problem Solving Without AI" right="AI-Assisted Component" right_items="Problem Solving Using AI; Learning to Verify Solutions; Responsible Use of AI" base="Tailor to Class Size and Course Level | Redesign Assessment" >}}
 
-I believe that university education is going through a fundamental shift in teaching and learning due to the impact of AI-enabled tools. I have experienced this shift firsthand, both as a student and as an instructor. As a result, I aim to train the next generation of
-students and researchers with a strong foundation in core concepts and the ability to leverage AI effectively and responsibly. Each course I teach will have two components: Human-only (e.g., critical thinking and solving problems without using AI), and AI-assisted (e.g., effectively and responsibly using AI to solve problems). Learning to verify AI-generated outputs is an integral part of the latter component.
+University education is going through a fundamental shift in teaching and learning due to the impact of AI-enabled tools. I have experienced this shift firsthand, both as a student and as an instructor. As a result, I aim to train the next generation of students and researchers with a solid foundation in core concepts and the ability to use AI effectively and responsibly. Each course I teach will have two components: (1) *Human-only*: thinking critically and solving problems without AI and (2) *AI-assisted*: effectively and responsibly using AI to solve problems. Learning to verify AI-generated outputs is an integral part of the latter component.
 
 **Instructor**
 
@@ -111,7 +125,7 @@ CS 348: Information Systems [[Course Page]](teaching/cs348/)
 
 ## Awards and Honors
 
-- Summer 2025: Microsoft Fellowship (full) to attend the [EDBT'25 Summer School on AI & Data Management](https://dmai.cs.ucy.ac.cy/index.html).
+- Summer 2025: Microsoft-sponsored fellowship, [EDBT'25 Summer School on AI & Data Management](https://dmai.cs.ucy.ac.cy/index.html).
 
 - Fall 2022-Spring 2023: Graduate Teaching Fellow, Department of Computer Science, Purdue University.
 
