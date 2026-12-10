@@ -23,7 +23,9 @@ mamuna[at]purdue[dot]edu
 
 ## Research
 
-I specialize in **Machine Learning for Database Systems**, where I build ML-enhanced system components that are *instance-optimized*, i.e., custom-tailored to specific data and query workloads. In particular, I develop learned index structures that improve the efficiency of query processing over spatial and vector data. I am also expanding my research toward instance-optimized **Database Systems for AI Agents**. The systems I envision are tailored to specific AI agents that explore speculative branches through high-frequency forking. These systems aim to process agent-issued queries efficiently while keeping agent-modified data trustworthy.
+{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components; Indexing and Query Processing; Learned Multi-Dimensional Indexes" right="Systems for AI" right_items="Filtered Vector Search; Branchable Databases; Data Trustworthiness" base="Design Principles: Instance-Optimization | Extensibility" >}}
+
+Broadly, my research interests include the interplay between AI/ML and database systems, with a particular focus on indexing and query processing in spatial, vector, and branchable databases. In **ML for Database Systems** direction, I build ML-enhanced system components that are *instance-optimized*, i.e., custom-tailored to specific data and query workloads. Specifically, I develop learned index structures that improve the efficiency of query processing over multi-dimensional (spatial) data. I am also expanding my research toward instance-optimized **Database Systems for AI Agents**. The systems I envision are tailored to specific AI agents that explore speculative branches through high-frequency forking. These systems aim to process agent-issued queries efficiently while keeping agent-modified data trustworthy.
 
 
 
@@ -64,6 +66,11 @@ I specialize in **Machine Learning for Database Systems**, where I build ML-enha
 - B.Sc. in Computer Science, Islamic University of Technology, Bangladesh
 
 ## Teaching
+
+{{< pillars title="Each Course" left="Human-Only Component" left_items="Critical Thinking; Solid Foundational Knowledge; Problem Solving Without AI" right="AI-Assisted Component" right_items="Problem Solving Using AI; Learning to Verify Solutions; Responsible Use of AI" base="Tailor to Class Size and Course Level | Redesign Assessment" >}}
+
+I believe that university education is going through a fundamental shift in teaching and learning due to the impact of AI-enabled tools. I have experienced this shift firsthand, both as a student and as an instructor. As a result, I aim to train the next generation of
+students and researchers with a strong foundation in core concepts and the ability to leverage AI effectively and responsibly. Each course I teach will have two components: Human-only (e.g., critical thinking and solving problems without using AI), and AI-assisted (e.g., effectively and responsibly using AI to solve problems). Learning to verify AI-generated outputs is an integral part of the latter component.
 
 **Instructor**
 

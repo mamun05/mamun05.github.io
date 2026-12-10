@@ -1,0 +1,23 @@
+{{- /*
+  Two-pillar diagram drawn in HTML/CSS (replaces the old PNG figures).
+  Title on top, bracket line down to two side-by-side boxes,
+  and a base box with arrows pointing up into both boxes.
+  Params: title, left, left_items, right, right_items, base
+  Item lists are separated by ";".
+*/ -}}
+<div class="section-figure pillars" role="figure" aria-label="{{ .Get "title" }}">
+  <div class="pillars-title">{{ .Get "title" }}</div>
+  <div class="pillars-bracket" aria-hidden="true"><span></span></div>
+  <div class="pillars-cols">
+    <div class="pillar pillar-a">
+      <div class="pillar-head">{{ .Get "left" }}</div>
+      <ul>{{ range split (.Get "left_items") ";" }}<li>{{ trim . " " }}</li>{{ end }}</ul>
+    </div>
+    <div class="pillar pillar-b">
+      <div class="pillar-head">{{ .Get "right" }}</div>
+      <ul>{{ range split (.Get "right_items") ";" }}<li>{{ trim . " " }}</li>{{ end }}</ul>
+    </div>
+  </div>
+  <div class="pillars-arrows" aria-hidden="true"><span></span><span></span></div>
+  <div class="pillars-base">{{ .Get "base" }}</div>
+</div>

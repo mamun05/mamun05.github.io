@@ -53,10 +53,14 @@
 
 @mixin dark-appearance {
   @include theme(#212121, #fafafa, #aaaaaa, #0071bc, #a359e9, #7a5c00);
+  .pillar-a .pillar-head { color: #7fb0e6; }
+  .pillar-b .pillar-head { color: #d39ad3; }
 }
 
 @mixin light-appearance {
   @include theme(#ffffff, #212121, #666666, #1e70bf, #921292, #FFFF00);
+  .pillar-a .pillar-head { color: #1d4370; }
+  .pillar-b .pillar-head { color: #5a1a4f; }
 }
 
 body[a="dark"] { @include dark-appearance; }
@@ -167,6 +171,127 @@ figcaption {
   border-radius: 50%;
 }
 
+// Section figures (Research, Teaching): float right beside the text, leaving most of the width to the text
+.section-figure {
+  float: right;
+  width: 40%;
+  margin: 0.3rem 0 1rem 1.5rem;
+
+}
+
+// Two-pillar diagram (layouts/shortcodes/pillars.html): title -> bracket -> two boxes side by side <- arrows <- base box
+.pillars {
+  --gap: 0.5rem;
+  --col-center: calc((100% - var(--gap)) / 4);  // horizontal center of the left box
+  font-size: 11.5px;
+  line-height: 1.3;
+  text-align: center;
+  // Same width for every diagram so the text beside them lines up across sections;
+  // wide enough for the longest item ("Learned Multi-Dimensional Indexes") on one line
+  width: 420px;
+  max-width: 65%;
+
+  .pillars-title {
+    font-weight: 700;
+    font-size: 1.5em;
+  }
+
+  // Stem down from the title, then a horizontal bar with legs into each box
+  .pillars-bracket {
+    position: relative;
+    height: 16px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      height: 8px;
+      border-left: 2px solid currentColor;
+      transform: translateX(-1px);
+    }
+
+    span {
+      position: absolute;
+      top: 8px;
+      bottom: 0;
+      left: var(--col-center);
+      right: var(--col-center);
+      border: 2px solid currentColor;
+      border-bottom: none;
+    }
+  }
+
+  .pillars-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+  }
+
+  .pillar {
+    border: 2px solid currentColor;
+    border-radius: 0.6rem;
+    padding: 0.4rem 0.35rem;
+  }
+
+  .pillar-head {
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: 1.05em;
+    margin-bottom: 0.25rem;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    white-space: nowrap;
+    margin: 0.15rem 0;
+    text-align: center;
+    hyphens: none;
+  }
+
+  // Two arrows pointing up from the base box into each pillar
+  .pillars-arrows {
+    position: relative;
+    height: 18px;
+
+    span {
+      position: absolute;
+      top: 7px;
+      bottom: 0;
+      border-left: 2px solid currentColor;
+      transform: translateX(-1px);
+
+      &:first-child { left: var(--col-center); }
+      &:last-child { right: var(--col-center); transform: translateX(1px); }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: -7px;
+        left: -6px;
+        border-left: 5px solid transparent;
+        border-right: 5px solid transparent;
+        border-bottom: 7px solid currentColor;
+      }
+    }
+  }
+
+  .pillars-base {
+    border: 2px solid currentColor;
+    border-radius: 0.4rem;
+    padding: 0.3rem 0.5rem;
+    font-weight: 600;
+  }
+}
+
+// Keep each section's figure from spilling into the next heading
+h2 { clear: both; }
+
 // Pill-shaped link buttons
 .contact-links {
   display: flex;
@@ -200,4 +325,12 @@ figcaption {
     width: 55%;
     margin: 0 auto 1.5rem;
   }
+  .section-figure {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 0.5rem 0 1.5rem;
+  }
+  // Phones are too narrow for one-line items: let them wrap
+  .pillars .pillar-head, .pillars li { white-space: normal; }
 }
