@@ -26,7 +26,7 @@
     color: $--bg-color;
   }
 
-  *:target {
+  *:target:not(h2) {
     background: $--highlight;
     color: $--primary-text-color;
    }
@@ -103,7 +103,7 @@ p, li {
 }
 
 .w {
-  max-width: 780px;
+  max-width: 860px;
   margin: 0 auto;
   padding: 4rem 2rem;
 }
@@ -264,6 +264,19 @@ figcaption {
     hyphens: none;
   }
 
+  // Items are bold; a reference tag after one (e.g. "[1]") is normal weight
+  // and links to the Research bullet
+  li { font-weight: 700; }
+  li .pillar-venue, li a.pillar-venue:visited {
+    font-weight: 400;
+    color: inherit;
+    white-space: nowrap;
+  }
+  li a.pillar-venue:hover, li a.pillar-venue:focus-visible { text-decoration: underline; }
+
+  // Tag on its own line under the item (for long venue lists)
+  .pillar-venue-below { display: block; }
+
   // Two arrows pointing up from the base box into each pillar
   .pillars-arrows {
     position: relative;
@@ -320,6 +333,36 @@ h2 { clear: both; }
     transition: opacity 0.15s;
 
     &:hover { opacity: 0.7; text-decoration: none; }
+  }
+}
+
+// Research bullets numbered [1], [2], ... (cited by the figure): number hangs in the margin
+.research-refs {
+  list-style: none;
+  padding-left: 1.8em;
+
+  li { text-indent: -1.8em; }
+}
+
+// Horizontal bar of in-page section links
+html { scroll-behavior: smooth; }
+h2[id], .anchor { scroll-margin-top: 1rem; }
+
+.section-nav {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+  margin: 1.5rem 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+
+  a {
+    font-weight: bold;
+    text-decoration: none;
+    &:hover { text-decoration: underline; }
   }
 }
 

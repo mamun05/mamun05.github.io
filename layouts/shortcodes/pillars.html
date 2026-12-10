@@ -3,7 +3,8 @@
   Title on top, bracket line down to two side-by-side boxes,
   and a base box with arrows pointing up into both boxes.
   Params: title, left, left_items, right, right_items, base
-  Item lists are separated by ";".
+  Item lists are separated by ";". An item may be "Label|#target|[Venue]" (tag on the same line)
+  or "Label|#target|[Venues]|below" (tag on its own line); the item is bold and its plain tag links to #target.
 */ -}}
 <div class="section-figure pillars" role="figure" aria-label="{{ .Get "title" }}">
   {{- $title := .Get "title" }}
@@ -17,11 +18,11 @@
   <div class="pillars-cols">
     <div class="pillar pillar-a">
       <div class="pillar-head">{{ .Get "left" }}</div>
-      <ul>{{ range split (.Get "left_items") ";" }}<li>{{ trim . " " }}</li>{{ end }}</ul>
+      <ul>{{ range split (.Get "left_items") ";" }}<li>{{ partial "pillar_item.html" . }}</li>{{ end }}</ul>
     </div>
     <div class="pillar pillar-b">
       <div class="pillar-head">{{ .Get "right" }}</div>
-      <ul>{{ range split (.Get "right_items") ";" }}<li>{{ trim . " " }}</li>{{ end }}</ul>
+      <ul>{{ range split (.Get "right_items") ";" }}<li>{{ partial "pillar_item.html" . }}</li>{{ end }}</ul>
     </div>
   </div>
   <div class="pillars-arrows" aria-hidden="true"><span></span><span></span></div>

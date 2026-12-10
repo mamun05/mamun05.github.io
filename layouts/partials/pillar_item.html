@@ -1,0 +1,19 @@
+{{- /* One pillars item: "Label", "Label|#target|[Venue]" or "Label|#target|[Venues]|below".
+       The item is bold and its venue tag follows the label on the same line (or on its own line with "below")
+       and links to #target when one is given. */ -}}
+{{- $parts := split . "|" -}}
+{{- $label := trim (index $parts 0) " " -}}
+{{- $href := "" -}}{{- $venues := "" -}}{{- $below := false -}}
+{{- if ge (len $parts) 2 }}{{ $href = trim (index $parts 1) " " }}{{ end -}}
+{{- if ge (len $parts) 3 }}{{ $venues = trim (index $parts 2) " " }}{{ end -}}
+{{- if ge (len $parts) 4 }}{{ $below = eq (trim (index $parts 3) " ") "below" }}{{ end -}}
+{{- if $venues }}<span class="pillar-label">{{ $label }}</span>{{ else }}{{ $label }}{{ end -}}
+{{- with $venues -}}
+{{- if not $below }} {{ end -}}
+{{- $class := cond $below "pillar-venue pillar-venue-below" "pillar-venue" -}}
+{{- if $href -}}
+<a href="{{ $href }}" class="{{ $class }}">{{ . }}</a>
+{{- else -}}
+<span class="{{ $class }}">{{ . }}</span>
+{{- end -}}
+{{- end -}}
