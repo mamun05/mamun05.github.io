@@ -6,7 +6,13 @@
   Item lists are separated by ";".
 */ -}}
 <div class="section-figure pillars" role="figure" aria-label="{{ .Get "title" }}">
-  <div class="pillars-title">{{ .Get "title" }}</div>
+  {{- $title := .Get "title" }}
+  {{- if in $title "+" }}
+  {{- $parts := split $title "+" }}
+  <div class="pillars-title pillars-title-split"><span>{{ trim (index $parts 0) " " }}</span><span>+</span><span>{{ trim (index $parts 1) " " }}</span></div>
+  {{- else }}
+  <div class="pillars-title">{{ $title }}</div>
+  {{- end }}
   <div class="pillars-bracket" aria-hidden="true"><span></span></div>
   <div class="pillars-cols">
     <div class="pillar pillar-a">

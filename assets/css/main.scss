@@ -196,6 +196,16 @@ figcaption {
     font-size: 1.5em;
   }
 
+  // "A + B": center the "+" itself so it sits over the stem below
+  .pillars-title-split {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    column-gap: 0.3em;
+
+    span:first-child { text-align: right; }
+    span:last-child { text-align: left; }
+  }
+
   // Stem down from the title, then a horizontal bar with legs into each box
   .pillars-bracket {
     position: relative;
