@@ -341,7 +341,11 @@ h2 { clear: both; }
   padding-left: 1.8em;
 
   li { text-indent: -1.8em; }
+  strong { font-weight: 600; }
 }
+
+.future-dirs strong { font-weight: 600; }
+.semibold { font-weight: 600; }
 
 // Horizontal bar of in-page section links
 html { scroll-behavior: smooth; }

@@ -34,14 +34,14 @@ I am a Ph.D. candidate in the Department of Computer Science at Purdue Universit
 
 I build ML-enhanced system components often using two design principles: (1) **Instance-Optimization**: custom-tailoring components to specific data and query workloads and (2) **Extensibility**: augmenting existing components rather than replacing them.
 I am now extending instance-optimization to agentic workloads involving branchable databases. As autonomous AI agents gain write access to databases, I pose the following question: *Should we trust the data retrieved from an agent-modified database, and if so, to what degree?* 
-My long-term goal is to build **instance-optimized and trustworthy database systems for AI agents**.
+My long-term goal is to build <strong class="semibold">instance-optimized and trustworthy database systems for AI agents</strong>.
 
 
 **ML for Systems**
 
 - {{< anchor "ai-r-tree" >}}1. **The AI+R-tree: An Instance-Optimized R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a traditional disk-based R-tree.
 - {{< anchor "query-tradeoffs" >}}2. **Query Processing Tradeoffs** ([GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). Supporting dynamic query workloads, investigation on ML model selection, designing a custom loss function tailored to the requirements of query processing, and up to 5.4× faster under dynamic workloads with up to 99% recall.
-- {{< anchor "extensibility" >}}3. **Extensibility of Learned Indexes** (in preparation). How many ways can a learned one-dimensional index be extended to multi-dimensional spaces without modifying it? Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five extension approaches and compared under read-only, write-only, and mixed workloads.
+- {{< anchor "extensibility" >}}3. **Extensibility of Learned Indexes** (in preparation). Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five different extension approaches and compared under read-only, write-only, and mixed workloads.
 - {{< anchor "learned-md-indexes" >}}4. **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and 10 future research directions.
 {.research-refs}
 
@@ -55,6 +55,7 @@ My long-term goal is to build **instance-optimized and trustworthy database syst
 
 - {{< anchor "robust-indexes" >}} **Robust and Deployable Learned Multi-dimensional Indexes**. keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
 - {{< anchor "db-for-agents" >}} **Instance-Optimized and Trustworthy Systems for Agents**. instance-optimized indexing and query processing for branchable databases, and native support for data (not code) verification that agents have modified.
+{.future-dirs}
 
 
 
