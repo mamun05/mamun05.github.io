@@ -384,6 +384,24 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
     max-width: none;
     margin: 0.5rem 0 1.5rem;
   }
-  // Phones are too narrow for one-line items: let them wrap
-  .pillars .pillar-head, .pillars li { white-space: normal; }
+  // Phones are too narrow for two boxes side by side at the page font size, so stack
+  // them full width (every line then fits on one line): a single stem from the title
+  // into the top box, and a single arrow from the base box into the bottom one.
+  .pillars {
+    .pillars-cols { grid-template-columns: 1fr; }
+    .pillars-bracket {
+      height: 10px;
+      &::before { height: 10px; }
+      span { display: none; }
+    }
+    .pillars-arrows span {
+      &:first-child { display: none; }
+      &:last-child { right: 50%; }
+    }
+    // Base box: one part per line instead of wrapping mid-phrase
+    .pillars-base-part { display: block; }
+    .pillars-base-sep { display: none; }
+    // Safety net for very narrow screens only
+    .pillar-head, li { white-space: normal; }
+  }
 }

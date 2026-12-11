@@ -26,5 +26,5 @@
     </div>
   </div>
   <div class="pillars-arrows" aria-hidden="true"><span></span><span></span></div>
-  <div class="pillars-base">{{ .Get "base" }}</div>
+  <div class="pillars-base">{{ range $i, $p := split (.Get "base") "|" }}{{ if $i }}<span class="pillars-base-sep"> | </span>{{ end }}<span class="pillars-base-part">{{ trim $p " " }}</span>{{ end }}</div>
 </div>
