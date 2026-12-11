@@ -40,15 +40,15 @@ My long-term goal is to build **instance-optimized and trustworthy database syst
 **ML for Systems**
 
 - {{< anchor "ai-r-tree" >}}1. **The AI+R-tree: An Instance-Optimized R-tree** ([MDM'22](https://ieeexplore.ieee.org/abstract/document/9861112)). An *overlap ratio* classifier routes high-overlap range queries to a learned index (the AI-tree) and low-overlap queries to a traditional R-tree. Up to 5× faster than a traditional disk-based R-tree.
-- {{< anchor "query-tradeoffs" >}}2. **Query Processing Tradeoffs** ([GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). Supporting dynamic query workloads, investigation on ML model selction, designing a custom loss function tailored to the requirements of query processing, and up to 5.4× faster under dynamic workloads with up to 99% recall.
+- {{< anchor "query-tradeoffs" >}}2. **Query Processing Tradeoffs** ([GeoAI@SIGSPATIAL'25](https://dl.acm.org/doi/10.1145/3764912.3770834)). Supporting dynamic query workloads, investigation on ML model selection, designing a custom loss function tailored to the requirements of query processing, and up to 5.4× faster under dynamic workloads with up to 99% recall.
 - {{< anchor "extensibility" >}}3. **Extensibility of Learned Indexes** (in preparation). How many ways can a learned one-dimensional index be extended to multi-dimensional spaces without modifying it? Multi-dimensional variants of ALEX, LIFT, LIPP, and PGM, built with five extension approaches and compared under read-only, write-only, and mixed workloads.
-- {{< anchor "learned-md-indexes" >}}4. **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and 10 futurer research directions.
+- {{< anchor "learned-md-indexes" >}}4. **Learned Multi-dimensional Indexes: Survey and Tutorials** ([ACM CSUR'25](https://dl.acm.org/doi/full/10.1145/3768575), [SIGMOD'25](https://dl.acm.org/doi/abs/10.1145/3722212.3725639), [SIGSPATIAL'20](https://dl.acm.org/doi/abs/10.1145/3397536.3426358)). The first survey article on the subject, a taxonomy of 100+ one- and multi-dimensional learned indexes, and 10 future research directions.
 {.research-refs}
 
 
 **Systems for AI**
 
-- {{< anchor "ifvs" >}}5. **iFVS: Towards Instance-Optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Introduces filter-aware, query-specific codebooks for quantized filtered vector search, improving the QPS–recall trade-off over several fixed-codebook baselines.
+- {{< anchor "ifvs" >}}5. **iFVS: Towards Instance-Optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Filtered vector search (FVS) is a key data retrieval operation in modern AI systems. iFVS generates a query- and filter-aware codebook to achieve better QPS-recall tradeoffs over quantized vector data. iFVS generates query- and filter-aware codebooks to improve the QPS–recall tradeoffs over quantized vector data.
 {.research-refs}
 
 **Future Directions**
