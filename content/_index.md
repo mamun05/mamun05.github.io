@@ -100,7 +100,7 @@ My long-term goal is to build <strong class="semibold">instance-optimized and tr
 
 {{< pillars title="Each Course" left="Human-Only Component" left_items="Critical Thinking; Solid Foundational Knowledge; Problem Solving Without AI" right="AI-Assisted Component" right_items="Problem Solving Using AI; Learning to Verify Solutions; Responsible Use of AI" base="Tailor to Class Size and Course Level | Redesign Assessment" >}}
 
-Each course I teach will have two components: (1) **Human-Only**: thinking critically and solving problems without AI and (2) **AI-Assisted**: effectively and responsibly using AI to solve problems. Learning to verify AI-generated outputs is an integral part of the latter component. I envision custom-tailoring each course to its learning outcomes, class size, and the students’ academic level. I believe that traditional assessment methods and criteria should also be redesigned.
+Each course I teach will have two components: (1) **Human-Only**: thinking critically and solving problems without AI and (2) **AI-Assisted**: effectively and responsibly using AI to solve problems. Learning to verify AI-generated outputs is an integral part of the latter component. I envision tailoring each course to its learning outcomes, class size, and the students’ academic level. I believe that traditional assessment methods and criteria should also be redesigned.
 
 **Instructor**
 
