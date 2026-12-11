@@ -48,7 +48,7 @@ My long-term goal is to build **instance-optimized and trustworthy database syst
 
 **Systems for AI**
 
-- {{< anchor "ifvs" >}}5. **iFVS: Towards Instance-Optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Filtered vector search (FVS) is a key data retrieval operation in modern AI systems. iFVS generates a query- and filter-aware codebook to achieve better QPS-recall tradeoffs over quantized vector data. iFVS generates query- and filter-aware codebooks to improve the QPS–recall tradeoffs over quantized vector data.
+- {{< anchor "ifvs" >}}5. **iFVS: Towards Instance-Optimized Filtered Vector Search** ([arXiv'26](https://arxiv.org/abs/2607.22922)). Filtered vector search (FVS) is a core data retrieval operation in modern AI systems. iFVS generates query- and filter-aware codebooks to improve the QPS–recall tradeoffs over quantized vector data.
 {.research-refs}
 
 **Future Directions**
