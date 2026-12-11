@@ -384,24 +384,17 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
     max-width: none;
     margin: 0.5rem 0 1.5rem;
   }
-  // Phones are too narrow for two boxes side by side at the page font size, so stack
-  // them full width (every line then fits on one line): a single stem from the title
-  // into the top box, and a single arrow from the base box into the bottom one.
+  // Phones: same side-by-side figure as on desktop, with every line on one line.
+  // The page font is too big for that, so the figure text is 12px; the script in
+  // layouts/shortcodes/pillars.html shrinks it further only if a line still doesn't fit.
+  // The figure also reaches into the page's side padding to give the boxes more room.
   .pillars {
-    .pillars-cols { grid-template-columns: 1fr; }
-    .pillars-bracket {
-      height: 10px;
-      &::before { height: 10px; }
-      span { display: none; }
-    }
-    .pillars-arrows span {
-      &:first-child { display: none; }
-      &:last-child { right: 50%; }
-    }
-    // Base box: one part per line instead of wrapping mid-phrase
-    .pillars-base-part { display: block; }
-    .pillars-base-sep { display: none; }
-    // Safety net for very narrow screens only
-    .pillar-head, li { white-space: normal; }
+    --gap: 0.4rem;
+    font-size: 12px;
+    width: calc(100% + 1.6rem);
+    margin: 0.5rem -0.8rem 1.5rem;
+
+    .pillar { padding: 0.35em 0.3em; }
+    .pillars-base { padding: 0.3em 0.4em; }
   }
 }
