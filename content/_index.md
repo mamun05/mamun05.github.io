@@ -30,7 +30,7 @@ I am a Ph.D. candidate in the Department of Computer Science at Purdue Universit
 
 ## Research
 
-{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing and Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-dimensional Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents; Data Trustworthiness|#db-for-agents" base="Design Principles: Instance-Optimization | Extensibility" >}}
+{{< pillars title="AI/ML + Systems" left="ML for Systems" left_items="ML-Enhanced Components|#ai-r-tree|[1]; Indexing and Query Processing|#query-tradeoffs|[2, 3]; Learned Multi-dimensional Indexes|#learned-md-indexes|[4]" right="Systems for AI" right_items="Filtered Vector Search|#ifvs|[5]; Branchable Databases|#db-for-agents|[ongoing]; Data Trustworthiness|#db-for-agents|[ongoing]" base="Design Principles: Instance-Optimization | Extensibility" >}}
 
 I build ML-enhanced system components often using two design principles: (1) **Instance-Optimization**: custom-tailoring components to specific data and query workloads and (2) **Extensibility**: augmenting existing components rather than replacing them.
 I am now extending instance-optimization to agentic workloads involving branchable databases. As autonomous AI agents gain write access to databases, I pose the following question: *Should we trust the data retrieved from an agent-modified database, and if so, to what degree?* 
@@ -53,8 +53,8 @@ My long-term goal is to build <strong class="semibold">instance-optimized and tr
 
 **Future Directions**
 
-- {{< anchor "robust-indexes" >}} **Robust and Deployable Learned Multi-dimensional Indexes**. keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
-- {{< anchor "db-for-agents" >}} **Instance-Optimized and Trustworthy Systems for Agents**. instance-optimized indexing and query processing for branchable databases, and native support for data (not code) verification that agents have modified.
+- {{< anchor "robust-indexes" >}} **Robust and Deployable Learned Multi-dimensional Indexes**. Keeping learned multi-dimensional indexes robust to changes in data and query workloads, and an easy-to-adopt framework for plugging them into real systems. 
+- {{< anchor "db-for-agents" >}} **Instance-Optimized and Trustworthy Systems for Agents**. Instance-optimized indexing and query processing for branchable databases, and native support for data (not code) verification that agents have modified.
 {.future-dirs}
 
 

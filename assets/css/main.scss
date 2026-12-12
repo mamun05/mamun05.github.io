@@ -314,16 +314,19 @@ figcaption {
 // Keep each section's figure from spilling into the next heading
 h2 { clear: both; }
 
-// Pill-shaped link buttons
+// Pill-shaped link buttons, all as wide as the widest one (equal 1fr columns)
 .contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  width: max-content;
+  max-width: 100%;
   gap: 0.5rem;
   margin: 1rem 0;
 
   a {
-    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
     padding: 0.3rem 0.8rem;
     border: 1px solid currentColor;
     border-radius: 1rem;
@@ -363,7 +366,6 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
   border-bottom: 1px solid currentColor;
 
   a {
-    font-weight: bold;
     text-decoration: none;
     &:hover { text-decoration: underline; }
   }
@@ -371,6 +373,10 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
 
 @media (max-width: 768px) {
   .w { padding: 2rem 1.2rem; }
+  .contact-links {  // not enough room for one row: three equal columns
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, 1fr);
+  }
   .section-nav { justify-content: center; }  // links wrap here, so center the rows
   .profile-img { width: 40%; }
 }
