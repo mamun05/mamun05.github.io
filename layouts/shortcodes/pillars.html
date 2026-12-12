@@ -28,22 +28,42 @@
   <div class="pillars-arrows" aria-hidden="true"><span></span><span></span></div>
   <div class="pillars-base">{{ .Get "base" }}</div>
 </div>
-{{- /* Phones: start from the CSS font size (12px) and shrink this figure just until no line overflows its box. */}}
+{{- /* Sizing, for all the figures on the page together:
+       1. Phones: start from the CSS font size (12px) and shrink each figure just until no line overflows its box.
+       2. All widths: give every figure the size of the one that needs the most room, so they look uniform. */}}
 <script>
-(function (fig) {
+(function () {
   function fit() {
-    fig.style.fontSize = "";
-    if (window.innerWidth > 600) return;
-    var cols = fig.querySelector(".pillars-cols");
-    var size = parseFloat(getComputedStyle(fig).fontSize);
-    while (cols.scrollWidth > cols.clientWidth && size > 6) {
-      size -= 0.25;
-      fig.style.fontSize = size + "px";
-    }
+    var figs = Array.from(document.querySelectorAll(".pillars"));
+    var sizes = figs.map(function (fig) {
+      var cols = fig.querySelector(".pillars-cols");
+      fig.style.fontSize = fig.style.width = cols.style.gridTemplateColumns = "";
+      var font = parseFloat(getComputedStyle(fig).fontSize);
+      while (window.innerWidth <= 600 && cols.scrollWidth > cols.clientWidth && font > 6) {
+        font -= 0.25;
+        fig.style.fontSize = font + "px";
+      }
+      return {
+        font: font,
+        width: fig.getBoundingClientRect().width,
+        columns: getComputedStyle(cols).gridTemplateColumns
+      };
+    });
+    // The figure that needs the most room: smallest fitted text, then greatest width
+    var ref = sizes.reduce(function (a, b) {
+      return b.font < a.font || (b.font === a.font && b.width > a.width) ? b : a;
+    });
+    figs.forEach(function (fig) {
+      fig.style.fontSize = ref.font + "px";
+      fig.style.width = ref.width + "px";
+      fig.querySelector(".pillars-cols").style.gridTemplateColumns = ref.columns;
+    });
   }
   fit();
+  if (window.pillarsReady) return;  // the listeners below are needed only once per page
+  window.pillarsReady = true;
   window.addEventListener("resize", fit);
   window.addEventListener("load", fit);
   if (document.fonts) document.fonts.ready.then(fit);
-})(document.currentScript.previousElementSibling);
+})();
 </script>

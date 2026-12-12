@@ -392,14 +392,14 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
     width: 100%;
     a {
       padding: 0.3rem 0;
-      font-size: min(0.85em, 3vw);
+      font-size: unquote("min(0.85em, 3vw)");  // unquote: the Sass in the Hugo used by GitHub can't mix units in min()
     }
   }
   .section-nav {  // one line: small gaps, and text that scales with the screen
     flex-wrap: nowrap;
     justify-content: space-between;
     gap: 0;
-    font-size: min(1em, 2.7vw);
+    font-size: unquote("min(1em, 2.7vw)");  // unquote: the Sass in the Hugo used by GitHub can't mix units in min()
     a { white-space: nowrap; }
   }
   .section-figure {
