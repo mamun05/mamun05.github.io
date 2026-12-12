@@ -373,9 +373,9 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
 
 @media (max-width: 768px) {
   .w { padding: 2rem 1.2rem; }
-  .contact-links {  // not enough room for one row: three equal columns
-    grid-auto-flow: row;
-    grid-template-columns: repeat(3, 1fr);
+  .contact-links {  // tighter buttons, so all of them stay on one line
+    gap: 0.25rem;
+    a { padding: 0.3rem; }
   }
   .section-nav { justify-content: center; }  // links wrap here, so center the rows
   .profile-img { width: 40%; }
@@ -387,6 +387,20 @@ h2[id], .anchor { scroll-margin-top: 1rem; }
     float: none;
     width: 55%;
     margin: 0 auto 1.5rem;
+  }
+  .contact-links {  // equal buttons across the full width; text scales with the screen
+    width: 100%;
+    a {
+      padding: 0.3rem 0;
+      font-size: min(0.85em, 3vw);
+    }
+  }
+  .section-nav {  // one line: small gaps, and text that scales with the screen
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0;
+    font-size: min(1em, 2.7vw);
+    a { white-space: nowrap; }
   }
   .section-figure {
     float: none;
